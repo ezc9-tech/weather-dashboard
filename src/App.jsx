@@ -11,7 +11,7 @@ function App() {
   })
   const [weatherFilter, setWeatherFilter] = useState("All")
   const [daySearch, setDaySearch] = useState("")
-  const apikey = "158dc630cb0f47fb88fc42b1891e1952"
+  const apikey = ""
   
   function fetchForecast () {
     fetch (`https://api.weatherbit.io/v2.0/forecast/daily?lat=47.6061&lon=-122.3328&days=16&units=I&key=${apikey}`)
