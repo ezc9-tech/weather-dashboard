@@ -1,3 +1,5 @@
+import { Link } from "react-router";
+
 export default function List(props) {
     const { data } = props;
 
@@ -12,6 +14,7 @@ export default function List(props) {
                         <th>Weather</th>
                         <th>Wind Speed</th>
                         <th>UV Index</th>
+                        <th>Details</th>
                     </tr>
                 </thead>
                 <tbody>
@@ -23,6 +26,9 @@ export default function List(props) {
                             <td>{item.weather.description}</td>
                             <td>{item.wind_spd} mph</td>
                             <td>{item.uv}</td>
+                            <td>
+                                <Link to={`/details/${item.datetime}`}>🔗</Link>
+                            </td>
                         </tr>
                     ))}
                 </tbody>
